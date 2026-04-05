@@ -1,0 +1,14 @@
+{
+    "101021030": {
+        "name": "Kunfola Afolabi",
+        "email": "ademikunfola@ontariotechu.net",
+        "grades": [
+            {
+                "subject": "Writing And Critical Thinking",
+                "score": 95.0,
+                "date_recorded": "2026-04-04",
+                "letter_grade": "A"
+            }
+        ]
+    }
+}
